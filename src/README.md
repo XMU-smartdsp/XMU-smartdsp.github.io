@@ -12,7 +12,7 @@ projects:
   - icon: project
     name: JarvisArt项目
     desc: JarvisArt 项目主页
-    link: https://github.com/LYL1015/JarvisArt
+    link: https://github.com/lyrics7/SmartDSP-Jarvis
   - icon: project
     name: 工业异常检测项目
     desc: Unsupervised Anomaly Detection Resources

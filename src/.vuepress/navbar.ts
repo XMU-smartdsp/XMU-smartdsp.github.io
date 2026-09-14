@@ -87,7 +87,7 @@ export default navbar([
       {
         text: "JarvisArt项目",
         // icon: "home",
-        link: "https://mp.weixin.qq.com/s/oGhkzO7ZWB7vQab-mLPrAw",
+        link: "https://github.com/lyrics7/SmartDSP-Jarvis",
       },
     ],
   },
