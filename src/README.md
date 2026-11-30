@@ -10,6 +10,10 @@ heroFullScreen: false
 tagline: LAB OF SMART DATA AND SIGNAL PROCESSING, XIAMEN UNIVERSITY, FUJIAN CHINA
 projects:
   - icon: project
+    name: 招聘科研助理｜截止 2026年12月11日
+    desc: 厦门大学信息学院科研助理招聘 1 名，点击查看岗位要求与报名方式
+    link: /recruitment.html
+  - icon: project
     name: JarvisArt项目
     desc: JarvisArt 项目主页
     link: https://github.com/lyrics7/SmartDSP-Jarvis
@@ -27,6 +31,8 @@ projects:
     link: dataset/OptimusPrime
 footer: 地址：中国福建省厦门市翔安区厦门大学翔安校区西部片区6号楼211/201
 ---
+
+<RecruitmentAnnouncement />
 
 <br/>
 <h2 style="text-align: center;">实验室成果</h2>
