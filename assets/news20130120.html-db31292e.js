@@ -1,0 +1,1 @@
+import{_ as r,o as t,c as n,b as a,d as s}from"./app-16047d67.js";const o={};function c(d,e){return t(),n("div",null,[...e[0]||(e[0]=[a("h1",{id:"实验室春游",tabindex:"-1"},[a("a",{class:"header-anchor",href:"#实验室春游","aria-hidden":"true"},"#"),s(" 实验室春游")],-1)])])}const _=r(o,[["render",c],["__file","news20130120.html.vue"]]);export{_ as default};
