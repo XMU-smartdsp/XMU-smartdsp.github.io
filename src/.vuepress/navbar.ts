@@ -3,7 +3,7 @@ import { navbar } from "vuepress-theme-hope";
 export default navbar([
   "/",
   {
-    text: "招聘启事",
+    text: "拟聘人员公示",
     icon: "circle-info",
     link: "/recruitment.html",
   },

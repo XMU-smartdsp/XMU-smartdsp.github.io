@@ -10,8 +10,8 @@ heroFullScreen: false
 tagline: LAB OF SMART DATA AND SIGNAL PROCESSING, XIAMEN UNIVERSITY, FUJIAN CHINA
 projects:
   - icon: project
-    name: 招聘科研助理｜截止 2026年12月11日
-    desc: 厦门大学信息学院科研助理招聘 1 名，点击查看岗位要求与报名方式
+    name: 科研助理拟聘人员公示
+    desc: 厦门大学智能数据分析与处理实验室拟聘人员公示
     link: /recruitment.html
   - icon: project
     name: JarvisArt项目
@@ -31,8 +31,6 @@ projects:
     link: dataset/OptimusPrime
 footer: 地址：中国福建省厦门市翔安区厦门大学翔安校区西部片区6号楼211/201
 ---
-
-<RecruitmentAnnouncement />
 
 <br/>
 <h2 style="text-align: center;">实验室成果</h2>
